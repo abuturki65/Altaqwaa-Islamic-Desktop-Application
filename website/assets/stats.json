@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-07T12:43:58.800Z",
+  "updated_at": "2026-12-08T13:57:40.291Z",
   "github": {
     "repo": "rn0x/altaqwaa-desktop",
     "html_url": "https://github.com/rn0x/altaqwaa-desktop",
     "stars": 278,
     "forks": 34,
     "watchers": 8,
-    "total_downloads": 9499,
+    "total_downloads": 9520,
     "releases_count": 19,
     "assets_count": 140,
     "platforms": {
       "windows": {
-        "downloads": 4157,
+        "downloads": 4168,
         "assets": 42
       },
       "linux": {
-        "downloads": 5342,
+        "downloads": 5352,
         "assets": 98
       }
     },
@@ -29,13 +29,13 @@
           {
             "name": "Altaqwaa.4.0.1.exe",
             "size": 197011861,
-            "count": 41,
+            "count": 42,
             "url": "https://github.com/rn0x/altaqwaa-desktop/releases/download/v4.0.1/Altaqwaa.4.0.1.exe"
           },
           {
             "name": "Altaqwaa.Setup.4.0.1.exe",
             "size": 197278466,
-            "count": 242,
+            "count": 252,
             "url": "https://github.com/rn0x/altaqwaa-desktop/releases/download/v4.0.1/Altaqwaa.Setup.4.0.1.exe"
           }
         ],
@@ -43,13 +43,13 @@
           {
             "name": "Altaqwaa-4.0.1-arm64.dmg",
             "size": 218276168,
-            "count": 43,
+            "count": 44,
             "url": "https://github.com/rn0x/altaqwaa-desktop/releases/download/v4.0.1/Altaqwaa-4.0.1-arm64.dmg"
           },
           {
             "name": "Altaqwaa-4.0.1.AppImage",
             "size": 213788079,
-            "count": 125,
+            "count": 128,
             "url": "https://github.com/rn0x/altaqwaa-desktop/releases/download/v4.0.1/Altaqwaa-4.0.1.AppImage"
           },
           {
@@ -61,19 +61,19 @@
           {
             "name": "altaqwaa-4.0.1.x86_64.rpm",
             "size": 173425389,
-            "count": 41,
+            "count": 42,
             "url": "https://github.com/rn0x/altaqwaa-desktop/releases/download/v4.0.1/altaqwaa-4.0.1.x86_64.rpm"
           },
           {
             "name": "altaqwaa_4.0.1_amd64.deb",
             "size": 193961820,
-            "count": 218,
+            "count": 220,
             "url": "https://github.com/rn0x/altaqwaa-desktop/releases/download/v4.0.1/altaqwaa_4.0.1_amd64.deb"
           },
           {
             "name": "latest-linux.yml",
             "size": 679,
-            "count": 5,
+            "count": 6,
             "url": "https://github.com/rn0x/altaqwaa-desktop/releases/download/v4.0.1/latest-linux.yml"
           },
           {
@@ -96,7 +96,7 @@
         "tag": "v4.0.1",
         "name": "v4.0.1",
         "published": "2026-09-04T03:11:28Z",
-        "downloads": 745,
+        "downloads": 764,
         "assets": 10,
         "url": "https://github.com/rn0x/altaqwaa-desktop/releases/tag/v4.0.1"
       },
@@ -152,7 +152,7 @@
         "tag": "v2.0.1",
         "name": "v2.0.1 ✨",
         "published": "2022-12-26T15:23:46Z",
-        "downloads": 171,
+        "downloads": 173,
         "assets": 8,
         "url": "https://github.com/rn0x/altaqwaa-desktop/releases/tag/v2.0.1"
       },
