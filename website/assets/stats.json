@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-16T13:58:45.276Z",
+  "updated_at": "2026-12-17T09:18:20.348Z",
   "github": {
     "repo": "rn0x/altaqwaa-desktop",
     "html_url": "https://github.com/rn0x/altaqwaa-desktop",
     "stars": 279,
     "forks": 35,
     "watchers": 8,
-    "total_downloads": 9605,
+    "total_downloads": 9609,
     "releases_count": 19,
     "assets_count": 140,
     "platforms": {
       "windows": {
-        "downloads": 4220,
+        "downloads": 4224,
         "assets": 42
       },
       "linux": {
@@ -35,7 +35,7 @@
           {
             "name": "Altaqwaa.Setup.4.0.1.exe",
             "size": 197278466,
-            "count": 292,
+            "count": 296,
             "url": "https://github.com/rn0x/altaqwaa-desktop/releases/download/v4.0.1/Altaqwaa.Setup.4.0.1.exe"
           }
         ],
@@ -96,7 +96,7 @@
         "tag": "v4.0.1",
         "name": "v4.0.1",
         "published": "2026-09-04T03:11:28Z",
-        "downloads": 841,
+        "downloads": 845,
         "assets": 10,
         "url": "https://github.com/rn0x/altaqwaa-desktop/releases/tag/v4.0.1"
       },
